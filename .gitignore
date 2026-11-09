@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+cache/
+weights/
+third_party/
+*.log
+
+data/*
+!data/episodes.csv
+!data/episode_ids.json
+
+outputs/**/*.npz
+outputs/**/*.mp4
+outputs/**/*.html

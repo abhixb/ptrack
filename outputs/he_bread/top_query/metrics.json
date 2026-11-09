@@ -1,0 +1,54 @@
+{
+  "episode": "he_bread",
+  "tag": "top_query",
+  "points": [
+    320,
+    320
+  ],
+  "norm_factor_m": 0.9868698120117188,
+  "dyn_frac": 0.4265625,
+  "bread": {
+    "first_contact_frame": 46,
+    "on_mask_by_quarter": [
+      0.949,
+      0.866,
+      0.908,
+      0.915
+    ],
+    "px_to_mask_by_quarter": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "precontact_jitter_mm": 0.8,
+    "first_16f_points_on_mask_by_quarter": [
+      0.868,
+      0.75,
+      0.897,
+      0.876
+    ]
+  },
+  "plate": {
+    "first_contact_frame": 378,
+    "on_mask_by_quarter": [
+      0.994,
+      0.979,
+      0.986,
+      0.933
+    ],
+    "px_to_mask_by_quarter": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "precontact_jitter_mm": 1.2,
+    "first_16f_points_on_mask_by_quarter": [
+      1.0,
+      0.999,
+      0.999,
+      0.851
+    ]
+  }
+}
