@@ -1,0 +1,25 @@
+# Measured round-2 configuration. The trained embedding has length 16.
+name: baseline_r2
+source_config: configs/realtime_cotracker.yaml
+tracker: cotracker3
+queries: 32
+sampling: spread
+step: 2
+window: 4
+trained_window: 16
+rates_hz: [10, 20]
+seed: 0
+lifting:
+  visibility: true
+  spread_mm: 22.5
+  jump_mm: 30.0
+  jump_window_s: 0.2
+  mask_px: 3.0
+  undistort: false
+rigid:
+  reference_fraction: 0.9
+  iterations: 200
+  inlier_mm: 10.0
+  min_cutoff_hz: 4.0
+  beta: 2.0
+  derivative_cutoff_hz: 1.0

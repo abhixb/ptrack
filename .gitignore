@@ -12,3 +12,10 @@ data/*
 outputs/**/*.npz
 outputs/**/*.mp4
 outputs/**/*.html
+
+bench.csv
+outputs/cotracker/alignment/
+outputs/cotracker/d3_worst/
+results/phase1_diagnosis.json
+results/phase5_sim3d.json
+results/phase5_selected_bodies.jpg

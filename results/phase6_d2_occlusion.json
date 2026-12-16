@@ -1,0 +1,1842 @@
+[
+  {
+    "episode": "d2/episode12",
+    "frame": 0,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 2,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 4,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 6,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 8,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 10,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 12,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 14,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 16,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 18,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 20,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 22,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 24,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 26,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 28,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 30,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 32,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 34,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 36,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 38,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 40,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 42,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 44,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 46,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 48,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 50,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 52,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 54,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 56,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 57,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 58,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 59,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 60,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 61,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 63,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 65,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 67,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 69,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 71,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 73,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 75,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 77,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 79,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 81,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 83,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 85,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 87,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 89,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 91,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 93,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 95,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 97,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 99,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 101,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 103,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 105,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 107,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 109,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 111,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 113,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 115,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 117,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 119,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 121,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 123,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 125,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 127,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 129,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 131,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 133,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 135,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 137,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 139,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 141,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 143,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 145,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 147,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 149,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 151,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 153,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 155,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 157,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 159,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 160,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 161,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.96875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 162,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.96875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 164,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 165,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 167,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 169,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 171,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 173,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 175,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 177,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 179,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 181,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 183,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 185,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 187,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 189,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 191,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 193,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 195,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 197,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 199,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 201,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 203,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 205,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 207,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 209,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 211,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 213,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 215,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 217,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 219,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 221,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 223,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.90625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode12",
+    "frame": 224,
+    "reviewed_gripper_occlusion": null,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.84375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 0,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 2,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 4,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 6,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 8,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 10,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 12,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 14,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 16,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 18,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 20,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 22,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 24,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 26,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 28,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 30,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.9375,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 32,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.84375,
+    "reference_visible_fraction": 0.875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 34,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.71875,
+    "reference_visible_fraction": 0.71875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 36,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.625,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 38,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.5,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 40,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.46875,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 42,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 43,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 45,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 46,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 48,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.5,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 50,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.5,
+    "reference_visible_fraction": 0.5,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 52,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.5,
+    "reference_visible_fraction": 0.46875,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 54,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.5,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 56,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 58,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 60,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.53125,
+    "reference_visible_fraction": 0.46875,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 62,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.59375,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 64,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.65625,
+    "reference_visible_fraction": 0.5,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 66,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.65625,
+    "reference_visible_fraction": 0.53125,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 68,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.75,
+    "reference_visible_fraction": 0.53125,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 70,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 72,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 74,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 76,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 78,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 80,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 82,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 84,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 86,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 88,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.71875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 90,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.75,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 92,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.75,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 94,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 0.75,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 96,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 0.78125,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 98,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.75,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 100,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 0.71875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 102,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.71875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 104,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.9375,
+    "reference_visible_fraction": 0.65625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 106,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 108,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.65625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 110,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 112,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 0.8125,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 114,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.75,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 116,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.75,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 118,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.71875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 120,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 122,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 124,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 126,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.65625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 128,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.6875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 130,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 132,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.65625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 134,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.65625,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 136,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.59375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 138,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.5,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 140,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.5,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 142,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.4375,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 144,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.53125,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 146,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.5625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 148,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.53125,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 149,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.53125,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 150,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 152,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 154,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 156,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 158,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.625,
+    "low_visibility_review_cue": true
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 160,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.71875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 162,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.78125,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 164,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 0.875,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 166,
+    "reviewed_gripper_occlusion": true,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 168,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 170,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 172,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 174,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 176,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 178,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 1.0,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 180,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 182,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 184,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 186,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 188,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 190,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 192,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.96875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 194,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.9375,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 196,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.9375,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 198,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 200,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 202,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.90625,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 204,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 206,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 208,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 210,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.875,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 212,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.84375,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 214,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.84375,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 216,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.84375,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  },
+  {
+    "episode": "d2/episode5",
+    "frame": 218,
+    "reviewed_gripper_occlusion": false,
+    "co_visible_fraction": 0.84375,
+    "reference_visible_fraction": 1.0,
+    "low_visibility_review_cue": false
+  }
+]

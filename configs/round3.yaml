@@ -1,0 +1,50 @@
+baseline: configs/baseline_r2.yaml
+dataset_revision: baf61582e3e475ea614a638cd316eeb4a4433eeb
+cache: cache/round3
+results: results
+# Original camera3 frame indices. Intervals are half-open and were reviewed from RGB.
+intervals:
+  d1: {static: [[4, 40], [164, 191]], moving: [[70, 143]]}
+  d2: {static: [[4, 26], [177, 219]], moving: [[69, 157]]}
+  d3: {static: [[23, 48], [185, 212]], moving: [[70, 158]]}
+registration:
+  d1: {frames: [4, 17, 30], cup: [269, 140, 329, 216], bowl: [392, 177, 488, 265]}
+  d2: {frames: [3, 12, 22], cup: [386, 305, 458, 392], bowl: [207, 252, 311, 351]}
+  d3: {frames: [24, 36, 45], cup: [268, 131, 332, 207], bowl: [387, 218, 487, 312]}
+lifting_grid:
+  mask_mode: [0, 2, 4]
+  patch_in_mask: [true]
+  edge_gate_px: [3, 6, 9]
+  model_residual_gate: [10, 15, 20]
+  depth_registration_fix: true
+  shortlist: 3
+ransac_mm: [5, 7.5, 10]
+robotracker:
+  code_revision: a731bd9f1fe4fe742929cf14c7b58300c19899c3
+  model_revision: 21c9763f776bbaaf25d94c10a2b2e52748af0b8f
+  bench_revision: bc0dc38cafc0737505c42592401efa342c3f4fa5
+  checkpoint: weights/robotracker.pth
+  benchmark: data/RoboTrack-Bench
+  history_frames: 4
+  iterations: 4
+simulation:
+  revision: b2d8d2417b70c4ed87e76c8d7e682e491548dbb7
+  count: 50
+  candidate_count: 72
+  extra_candidate_count: 28
+  min_seed_queries: 8
+  seed_erosion_px: 2
+  rate_hz: 15
+  sparse_fill_px: 8
+  moving_mm_per_frame: 3
+  oracle_initialized_diagnostic: true
+episode_expansion:
+  catalogue_revision: ee45e5de8b065f104b2caf954e0dd6b35f5eccd6
+  per_condition: 5
+  conditions: [d1, d2, d3]
+  bootstrap_replicates: 2000
+  # Visually reviewed gripper overlap ranges in original camera3 frame indices.
+  d2_review_intervals:
+    d2/episode5: [[40, 102], [118, 167]]
+    d2/episode12: [[61, 79], [158, 174]]
+    d2/episode22: [[48, 174]]

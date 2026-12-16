@@ -1,0 +1,587 @@
+{
+  "revision": "b2d8d2417b70c4ed87e76c8d7e682e491548dbb7",
+  "evaluated": [
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_546/generated/house_546/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 546,
+      "num_frames": 47,
+      "point_tracks_file": "houses/house_546/generated/house_546/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_8530/generated/house_8530/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 8530,
+      "num_frames": 124,
+      "point_tracks_file": "houses/house_8530/generated/house_8530/episode_00000002_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_9588/generated/house_9588/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9588,
+      "num_frames": 70,
+      "point_tracks_file": "houses/house_9588/generated/house_9588/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_8364/generated/house_8364/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 8364,
+      "num_frames": 63,
+      "point_tracks_file": "houses/house_8364/generated/house_8364/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_9665/generated/house_9665/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9665,
+      "num_frames": 67,
+      "point_tracks_file": "houses/house_9665/generated/house_9665/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_6823/generated/house_6823/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6823,
+      "num_frames": 49,
+      "point_tracks_file": "houses/house_6823/generated/house_6823/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_6883/generated/house_6883/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6883,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_6883/generated/house_6883/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_306/generated/house_306/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 306,
+      "num_frames": 68,
+      "point_tracks_file": "houses/house_306/generated/house_306/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_5318/generated/house_5318/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 5318,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_5318/generated/house_5318/episode_00000002_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_1196/generated/house_1196/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 1196,
+      "num_frames": 66,
+      "point_tracks_file": "houses/house_1196/generated/house_1196/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_3967/generated/house_3967/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3967,
+      "num_frames": 67,
+      "point_tracks_file": "houses/house_3967/generated/house_3967/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_2307/generated/house_2307/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 2307,
+      "num_frames": 85,
+      "point_tracks_file": "houses/house_2307/generated/house_2307/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_8101/generated/house_8101/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 8101,
+      "num_frames": 53,
+      "point_tracks_file": "houses/house_8101/generated/house_8101/episode_00000002_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_5827/generated/house_5827/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 5827,
+      "num_frames": 62,
+      "point_tracks_file": "houses/house_5827/generated/house_5827/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_5849/generated/house_5849/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 5849,
+      "num_frames": 73,
+      "point_tracks_file": "houses/house_5849/generated/house_5849/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_4808/generated/house_4808/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4808,
+      "num_frames": 78,
+      "point_tracks_file": "houses/house_4808/generated/house_4808/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_3475/generated/house_3475/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3475,
+      "num_frames": 80,
+      "point_tracks_file": "houses/house_3475/generated/house_3475/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_9391/generated/house_9391/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9391,
+      "num_frames": 49,
+      "point_tracks_file": "houses/house_9391/generated/house_9391/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_5051/generated/house_5051/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 5051,
+      "num_frames": 80,
+      "point_tracks_file": "houses/house_5051/generated/house_5051/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_3661/generated/house_3661/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3661,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_3661/generated/house_3661/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_9435/generated/house_9435/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9435,
+      "num_frames": 63,
+      "point_tracks_file": "houses/house_9435/generated/house_9435/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_8695/generated/house_8695/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 8695,
+      "num_frames": 46,
+      "point_tracks_file": "houses/house_8695/generated/house_8695/episode_00000002_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_4920/generated/house_4920/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4920,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_4920/generated/house_4920/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_507/generated/house_507/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 507,
+      "num_frames": 76,
+      "point_tracks_file": "houses/house_507/generated/house_507/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_9568/generated/house_9568/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9568,
+      "num_frames": 82,
+      "point_tracks_file": "houses/house_9568/generated/house_9568/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_5429/generated/house_5429/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 5429,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_5429/generated/house_5429/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_4380/generated/house_4380/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4380,
+      "num_frames": 82,
+      "point_tracks_file": "houses/house_4380/generated/house_4380/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_4952/generated/house_4952/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4952,
+      "num_frames": 55,
+      "point_tracks_file": "houses/house_4952/generated/house_4952/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_3449/generated/house_3449/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3449,
+      "num_frames": 70,
+      "point_tracks_file": "houses/house_3449/generated/house_3449/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 3,
+      "file_name": "houses/house_7778/generated/house_7778/episode_00000003_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7778,
+      "num_frames": 46,
+      "point_tracks_file": "houses/house_7778/generated/house_7778/episode_00000003_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_6389/generated/house_6389/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6389,
+      "num_frames": 69,
+      "point_tracks_file": "houses/house_6389/generated/house_6389/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_2527/generated/house_2527/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 2527,
+      "num_frames": 82,
+      "point_tracks_file": "houses/house_2527/generated/house_2527/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_9493/generated/house_9493/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9493,
+      "num_frames": 77,
+      "point_tracks_file": "houses/house_9493/generated/house_9493/episode_00000002_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_3828/generated/house_3828/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3828,
+      "num_frames": 79,
+      "point_tracks_file": "houses/house_3828/generated/house_3828/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_9300/generated/house_9300/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9300,
+      "num_frames": 56,
+      "point_tracks_file": "houses/house_9300/generated/house_9300/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_7523/generated/house_7523/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7523,
+      "num_frames": 74,
+      "point_tracks_file": "houses/house_7523/generated/house_7523/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_4503/generated/house_4503/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4503,
+      "num_frames": 54,
+      "point_tracks_file": "houses/house_4503/generated/house_4503/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_7122/generated/house_7122/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7122,
+      "num_frames": 64,
+      "point_tracks_file": "houses/house_7122/generated/house_7122/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_103/generated/house_103/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 103,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_103/generated/house_103/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_9683/generated/house_9683/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9683,
+      "num_frames": 78,
+      "point_tracks_file": "houses/house_9683/generated/house_9683/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_1171/generated/house_1171/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 1171,
+      "num_frames": 55,
+      "point_tracks_file": "houses/house_1171/generated/house_1171/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_3679/generated/house_3679/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3679,
+      "num_frames": 50,
+      "point_tracks_file": "houses/house_3679/generated/house_3679/episode_00000001_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_7993/generated/house_7993/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7993,
+      "num_frames": 86,
+      "point_tracks_file": "houses/house_7993/generated/house_7993/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_6239/generated/house_6239/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6239,
+      "num_frames": 69,
+      "point_tracks_file": "houses/house_6239/generated/house_6239/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 4,
+      "file_name": "houses/house_963/generated/house_963/episode_00000004_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 963,
+      "num_frames": 75,
+      "point_tracks_file": "houses/house_963/generated/house_963/episode_00000004_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_31/generated/house_31/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 31,
+      "num_frames": 80,
+      "point_tracks_file": "houses/house_31/generated/house_31/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_4940/generated/house_4940/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4940,
+      "num_frames": 78,
+      "point_tracks_file": "houses/house_4940/generated/house_4940/episode_00000000_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 3,
+      "file_name": "houses/house_7171/generated/house_7171/episode_00000003_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7171,
+      "num_frames": 69,
+      "point_tracks_file": "houses/house_7171/generated/house_7171/episode_00000003_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 3,
+      "file_name": "houses/house_7069/generated/house_7069/episode_00000003_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7069,
+      "num_frames": 50,
+      "point_tracks_file": "houses/house_7069/generated/house_7069/episode_00000003_exo_camera_1_point_tracks.npz"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_7483/generated/house_7483/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7483,
+      "num_frames": 69,
+      "point_tracks_file": "houses/house_7483/generated/house_7483/episode_00000001_exo_camera_1_point_tracks.npz"
+    }
+  ],
+  "rejected": [
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_8515/generated/house_8515/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 8515,
+      "num_frames": 63,
+      "point_tracks_file": "houses/house_8515/generated/house_8515/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_286/generated/house_286/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 286,
+      "num_frames": 59,
+      "point_tracks_file": "houses/house_286/generated/house_286/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 3,
+      "file_name": "houses/house_9871/generated/house_9871/episode_00000003_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 9871,
+      "num_frames": 86,
+      "point_tracks_file": "houses/house_9871/generated/house_9871/episode_00000003_exo_camera_1_point_tracks.npz",
+      "reason": "Fewer than 8 interior seeds in the first quarter"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_4301/generated/house_4301/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 4301,
+      "num_frames": 117,
+      "point_tracks_file": "houses/house_4301/generated/house_4301/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_831/generated/house_831/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 831,
+      "num_frames": 54,
+      "point_tracks_file": "houses/house_831/generated/house_831/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_7831/generated/house_7831/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7831,
+      "num_frames": 60,
+      "point_tracks_file": "houses/house_7831/generated/house_7831/episode_00000001_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_703/generated/house_703/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 703,
+      "num_frames": 53,
+      "point_tracks_file": "houses/house_703/generated/house_703/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_523/generated/house_523/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 523,
+      "num_frames": 72,
+      "point_tracks_file": "houses/house_523/generated/house_523/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "Fewer than 8 interior seeds in the first quarter"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_7485/generated/house_7485/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 7485,
+      "num_frames": 84,
+      "point_tracks_file": "houses/house_7485/generated/house_7485/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "Fewer than 8 interior seeds in the first quarter"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_3289/generated/house_3289/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3289,
+      "num_frames": 65,
+      "point_tracks_file": "houses/house_3289/generated/house_3289/episode_00000001_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_3628/generated/house_3628/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3628,
+      "num_frames": 71,
+      "point_tracks_file": "houses/house_3628/generated/house_3628/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_1493/generated/house_1493/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 1493,
+      "num_frames": 68,
+      "point_tracks_file": "houses/house_1493/generated/house_1493/episode_00000001_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_6794/generated/house_6794/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6794,
+      "num_frames": 54,
+      "point_tracks_file": "houses/house_6794/generated/house_6794/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_1935/generated/house_1935/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 1935,
+      "num_frames": 64,
+      "point_tracks_file": "houses/house_1935/generated/house_1935/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_3053/generated/house_3053/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 3053,
+      "num_frames": 83,
+      "point_tracks_file": "houses/house_3053/generated/house_3053/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "Fewer than 8 interior seeds in the first quarter"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 1,
+      "file_name": "houses/house_5062/generated/house_5062/episode_00000001_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 5062,
+      "num_frames": 71,
+      "point_tracks_file": "houses/house_5062/generated/house_5062/episode_00000001_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_6264/generated/house_6264/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6264,
+      "num_frames": 80,
+      "point_tracks_file": "houses/house_6264/generated/house_6264/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_6498/generated/house_6498/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 6498,
+      "num_frames": 73,
+      "point_tracks_file": "houses/house_6498/generated/house_6498/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 0,
+      "file_name": "houses/house_768/generated/house_768/episode_00000000_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 768,
+      "num_frames": 51,
+      "point_tracks_file": "houses/house_768/generated/house_768/episode_00000000_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    },
+    {
+      "camera": "exo_camera_1",
+      "episode": 2,
+      "file_name": "houses/house_2328/generated/house_2328/episode_00000002_exo_camera_1_batch_1_of_1.mp4",
+      "house_id": 2328,
+      "num_frames": 65,
+      "point_tracks_file": "houses/house_2328/generated/house_2328/episode_00000002_exo_camera_1_point_tracks.npz",
+      "reason": "No compact stationary-then-lifted body with enough visible tracks"
+    }
+  ]
+}

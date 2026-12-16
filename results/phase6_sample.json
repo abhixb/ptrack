@@ -1,0 +1,167 @@
+[
+  {
+    "condition": "d1",
+    "episode": "episode12",
+    "path": "data/round3_episodes/d1/episode12.hdf5",
+    "cup_box": [
+      429,
+      265,
+      508,
+      352
+    ]
+  },
+  {
+    "condition": "d1",
+    "episode": "episode13",
+    "path": "data/round3_episodes/d1/episode13.hdf5",
+    "cup_box": [
+      476,
+      289,
+      558,
+      381
+    ]
+  },
+  {
+    "condition": "d1",
+    "episode": "episode22",
+    "path": "data/round3_episodes/d1/episode22.hdf5",
+    "cup_box": [
+      330,
+      142,
+      400,
+      233
+    ]
+  },
+  {
+    "condition": "d1",
+    "episode": "episode3",
+    "path": "data/round3_episodes/d1/episode3.hdf5",
+    "cup_box": [
+      402,
+      300,
+      484,
+      393
+    ]
+  },
+  {
+    "condition": "d1",
+    "episode": "episode5",
+    "path": "data/round3_episodes/d1/episode5.hdf5",
+    "cup_box": [
+      268,
+      138,
+      329,
+      216
+    ]
+  },
+  {
+    "condition": "d2",
+    "episode": "episode12",
+    "path": "data/round3_episodes/d2/episode12.hdf5",
+    "cup_box": [
+      416,
+      142,
+      486,
+      218
+    ]
+  },
+  {
+    "condition": "d2",
+    "episode": "episode13",
+    "path": "data/round3_episodes/d2/episode13.hdf5",
+    "cup_box": [
+      420,
+      283,
+      502,
+      373
+    ]
+  },
+  {
+    "condition": "d2",
+    "episode": "episode22",
+    "path": "data/round3_episodes/d2/episode22.hdf5",
+    "cup_box": [
+      464,
+      265,
+      544,
+      353
+    ]
+  },
+  {
+    "condition": "d2",
+    "episode": "episode3",
+    "path": "data/round3_episodes/d2/episode3.hdf5",
+    "cup_box": [
+      498,
+      306,
+      583,
+      401
+    ]
+  },
+  {
+    "condition": "d2",
+    "episode": "episode5",
+    "path": "data/round3_episodes/d2/episode5.hdf5",
+    "cup_box": [
+      383,
+      304,
+      459,
+      393
+    ]
+  },
+  {
+    "condition": "d3",
+    "episode": "episode12",
+    "path": "data/round3_episodes/d3/episode12.hdf5",
+    "cup_box": [
+      216,
+      270,
+      294,
+      357
+    ]
+  },
+  {
+    "condition": "d3",
+    "episode": "episode13",
+    "path": "data/round3_episodes/d3/episode13.hdf5",
+    "cup_box": [
+      494,
+      306,
+      578,
+      400
+    ]
+  },
+  {
+    "condition": "d3",
+    "episode": "episode22",
+    "path": "data/round3_episodes/d3/episode22.hdf5",
+    "cup_box": [
+      214,
+      291,
+      294,
+      381
+    ]
+  },
+  {
+    "condition": "d3",
+    "episode": "episode3",
+    "path": "data/round3_episodes/d3/episode3.hdf5",
+    "cup_box": [
+      216,
+      100,
+      317,
+      214
+    ]
+  },
+  {
+    "condition": "d3",
+    "episode": "episode5",
+    "path": "data/round3_episodes/d3/episode5.hdf5",
+    "cup_box": [
+      269,
+      132,
+      332,
+      207
+    ]
+  }
+]

@@ -1,0 +1,3425 @@
+{
+  "provenance": {
+    "git": "3b8d9801b466c026ad1057f43e5d508c75c8567e",
+    "gpu": "NVIDIA GeForce RTX 4070",
+    "episodes": {
+      "put_cup_in_bowl_amir/d1/1": "put_cup_in_bowl_amir/d1/1",
+      "put_cup_in_bowl_amir/d1/2": "put_cup_in_bowl_amir/d1/2",
+      "put_cup_in_bowl_amir/d1/3": "put_cup_in_bowl_amir/d1/3",
+      "put_cup_in_bowl_amir/d1/4": "put_cup_in_bowl_amir/d1/4",
+      "put_cup_in_bowl_amir/d1/5": "put_cup_in_bowl_amir/d1/5",
+      "put_cup_in_bowl_amir/d1/6": "put_cup_in_bowl_amir/d1/6",
+      "put_cup_in_bowl_amir/d1/7": "put_cup_in_bowl_amir/d1/7",
+      "put_cup_in_bowl_amir/d1/8": "put_cup_in_bowl_amir/d1/8",
+      "put_cup_in_bowl_amir/d1/9": "put_cup_in_bowl_amir/d1/9",
+      "put_cup_in_bowl_amir/d1/10": "put_cup_in_bowl_amir/d1/10",
+      "put_cup_in_bowl_amir/d1/11": "put_cup_in_bowl_amir/d1/11",
+      "put_cup_in_bowl_amir/d1/12": "put_cup_in_bowl_amir/d1/12",
+      "put_cup_in_bowl_amir/d1/13": "put_cup_in_bowl_amir/d1/13",
+      "put_cup_in_bowl_amir/d1/14": "put_cup_in_bowl_amir/d1/14",
+      "put_cup_in_bowl_amir/d1/15": "put_cup_in_bowl_amir/d1/15",
+      "put_cup_in_bowl_amir/d1/16": "put_cup_in_bowl_amir/d1/16",
+      "put_cup_in_bowl_amir/d1/17": "put_cup_in_bowl_amir/d1/17",
+      "put_cup_in_bowl_amir/d1/18": "put_cup_in_bowl_amir/d1/18",
+      "put_cup_in_bowl_amir/d1/19": "put_cup_in_bowl_amir/d1/19",
+      "put_cup_in_bowl_amir/d1/20": "put_cup_in_bowl_amir/d1/20",
+      "put_cup_in_bowl_amir/d1/21": "put_cup_in_bowl_amir/d1/21",
+      "put_cup_in_bowl_amir/d1/22": "put_cup_in_bowl_amir/d1/22",
+      "put_cup_in_bowl_amir/d1/23": "put_cup_in_bowl_amir/d1/23",
+      "put_cup_in_bowl_amir/d1/24": "put_cup_in_bowl_amir/d1/24",
+      "put_cup_in_bowl_amir/d1/25": "put_cup_in_bowl_amir/d1/25",
+      "put_cup_in_bowl_amir/d2/1": "put_cup_in_bowl_amir/d2/1",
+      "put_cup_in_bowl_amir/d2/2": "put_cup_in_bowl_amir/d2/2",
+      "put_cup_in_bowl_amir/d2/3": "put_cup_in_bowl_amir/d2/3",
+      "put_cup_in_bowl_amir/d2/4": "put_cup_in_bowl_amir/d2/4",
+      "put_cup_in_bowl_amir/d2/5": "put_cup_in_bowl_amir/d2/5",
+      "put_cup_in_bowl_amir/d2/6": "put_cup_in_bowl_amir/d2/6",
+      "put_cup_in_bowl_amir/d2/7": "put_cup_in_bowl_amir/d2/7",
+      "put_cup_in_bowl_amir/d2/8": "put_cup_in_bowl_amir/d2/8",
+      "put_cup_in_bowl_amir/d2/9": "put_cup_in_bowl_amir/d2/9",
+      "put_cup_in_bowl_amir/d2/10": "put_cup_in_bowl_amir/d2/10",
+      "put_cup_in_bowl_amir/d2/11": "put_cup_in_bowl_amir/d2/11",
+      "put_cup_in_bowl_amir/d2/12": "put_cup_in_bowl_amir/d2/12",
+      "put_cup_in_bowl_amir/d2/13": "put_cup_in_bowl_amir/d2/13",
+      "put_cup_in_bowl_amir/d2/14": "put_cup_in_bowl_amir/d2/14",
+      "put_cup_in_bowl_amir/d2/15": "put_cup_in_bowl_amir/d2/15",
+      "put_cup_in_bowl_amir/d2/16": "put_cup_in_bowl_amir/d2/16",
+      "put_cup_in_bowl_amir/d2/17": "put_cup_in_bowl_amir/d2/17",
+      "put_cup_in_bowl_amir/d2/18": "put_cup_in_bowl_amir/d2/18",
+      "put_cup_in_bowl_amir/d2/19": "put_cup_in_bowl_amir/d2/19",
+      "put_cup_in_bowl_amir/d2/20": "put_cup_in_bowl_amir/d2/20",
+      "put_cup_in_bowl_amir/d2/21": "put_cup_in_bowl_amir/d2/21",
+      "put_cup_in_bowl_amir/d2/22": "put_cup_in_bowl_amir/d2/22",
+      "put_cup_in_bowl_amir/d2/23": "put_cup_in_bowl_amir/d2/23",
+      "put_cup_in_bowl_amir/d2/24": "put_cup_in_bowl_amir/d2/24",
+      "put_cup_in_bowl_amir/d2/25": "put_cup_in_bowl_amir/d2/25",
+      "put_cup_in_bowl_amir/d3/1": "put_cup_in_bowl_amir/d3/1",
+      "put_cup_in_bowl_amir/d3/2": "put_cup_in_bowl_amir/d3/2",
+      "put_cup_in_bowl_amir/d3/3": "put_cup_in_bowl_amir/d3/3",
+      "put_cup_in_bowl_amir/d3/4": "put_cup_in_bowl_amir/d3/4",
+      "put_cup_in_bowl_amir/d3/5": "put_cup_in_bowl_amir/d3/5",
+      "put_cup_in_bowl_amir/d3/6": "put_cup_in_bowl_amir/d3/6",
+      "put_cup_in_bowl_amir/d3/7": "put_cup_in_bowl_amir/d3/7",
+      "put_cup_in_bowl_amir/d3/8": "put_cup_in_bowl_amir/d3/8",
+      "put_cup_in_bowl_amir/d3/9": "put_cup_in_bowl_amir/d3/9",
+      "put_cup_in_bowl_amir/d3/10": "put_cup_in_bowl_amir/d3/10",
+      "put_cup_in_bowl_amir/d3/11": "put_cup_in_bowl_amir/d3/11",
+      "put_cup_in_bowl_amir/d3/12": "put_cup_in_bowl_amir/d3/12",
+      "put_cup_in_bowl_amir/d3/13": "put_cup_in_bowl_amir/d3/13",
+      "put_cup_in_bowl_amir/d3/14": "put_cup_in_bowl_amir/d3/14",
+      "put_cup_in_bowl_amir/d3/15": "put_cup_in_bowl_amir/d3/15",
+      "put_cup_in_bowl_amir/d3/16": "put_cup_in_bowl_amir/d3/16",
+      "put_cup_in_bowl_amir/d3/17": "put_cup_in_bowl_amir/d3/17",
+      "put_cup_in_bowl_amir/d3/18": "put_cup_in_bowl_amir/d3/18",
+      "put_cup_in_bowl_amir/d3/19": "put_cup_in_bowl_amir/d3/19",
+      "put_cup_in_bowl_amir/d3/20": "put_cup_in_bowl_amir/d3/20",
+      "put_cup_in_bowl_amir/d3/21": "put_cup_in_bowl_amir/d3/21",
+      "put_cup_in_bowl_amir/d3/22": "put_cup_in_bowl_amir/d3/22",
+      "put_cup_in_bowl_amir/d3/23": "put_cup_in_bowl_amir/d3/23",
+      "put_cup_in_bowl_amir/d3/24": "put_cup_in_bowl_amir/d3/24",
+      "put_cup_in_bowl_amir/d3/25": "put_cup_in_bowl_amir/d3/25"
+    },
+    "seed": 0,
+    "source_hashes": {
+      "bench_round3.py": "4fda8c57b00d1ad2eb4c2ec989c4322c21c9d9e89fa2818cffbb7482a51ba1d9",
+      "cup_metrics.py": "38f1c0b76a8b661f812270363589d608493112b33537d3a18e59486e818de4b8",
+      "cup_replay.py": "64a2c0cb021019c96daa5bee110b4f170dd4d33327d1cf28c760e9f34b106894",
+      "cup_tracking.py": "55fba1ddfeb6f5997adb8a98d4ba2c008d14ed56079c25aaec62fab76785ea2b",
+      "round3_episodes.py": "4b011eead99866c37eb7b094d2f82c1f3ba1397f50dee279c93777b4304645a7",
+      "round3_measurement.py": "9a05e721c15c61d3811bbc6f3427c516f0482375e1285f340811945c2b9e408a",
+      "round3_robotracker.py": "e2047ab47c02705091a2a50dea990a0b5f688b9bb038b0c7e8098330e542a239",
+      "round3_sim.py": "a607359e12efe37a6a52765aa6f346f7af70b27298fef06a1e736dc2e3a28918",
+      "round3_summary.py": "65d2463bdd3c60b548c62ff862ff7944e2e4a6d37e26deadfcb3ed0c7fd8a684",
+      "round3_tar_ranges.py": "2153fee6a3c0557b5c32e45db0cbbc3a3505e7df30f9cf3cffb875f27beb7ad7"
+    },
+    "config": {
+      "baseline": {
+        "name": "baseline_r2",
+        "source_config": "configs/realtime_cotracker.yaml",
+        "tracker": "cotracker3",
+        "queries": 32,
+        "sampling": "spread",
+        "step": 2,
+        "window": 4,
+        "trained_window": 16,
+        "rates_hz": [
+          10,
+          20
+        ],
+        "seed": 0,
+        "lifting": {
+          "visibility": true,
+          "spread_mm": 22.5,
+          "jump_mm": 30.0,
+          "jump_window_s": 0.2,
+          "mask_px": 3.0,
+          "undistort": false
+        },
+        "rigid": {
+          "reference_fraction": 0.9,
+          "iterations": 200,
+          "inlier_mm": 10.0,
+          "min_cutoff_hz": 4.0,
+          "beta": 2.0,
+          "derivative_cutoff_hz": 1.0
+        }
+      },
+      "inputs": {
+        "episodes": {
+          "d1": "data/cup_bench/d1.hdf5",
+          "d2": "data/cup_bench/d2.hdf5",
+          "d3": "data/cup_bench/d3.hdf5"
+        },
+        "cache": "cache/cotracker",
+        "checkpoint": "weights/cotracker3_online.pth",
+        "fallback_checkpoint": "weights/bootstapnext.pth",
+        "gold_checkpoint": "katefgroup/TrackEverything",
+        "gold_revision": "bc7fdfa1032453aeb5e5fde12cbd257c9e5fc56a",
+        "seed": 0,
+        "sam2_model": "facebook/sam2.1-hiera-large",
+        "sam2_revision": "665f8e2ad61cf5f53d65644ff27c8ee525124610",
+        "cup_boxes": {
+          "d1": [
+            268,
+            138,
+            329,
+            216
+          ],
+          "d2": [
+            383,
+            304,
+            459,
+            393
+          ],
+          "d3": [
+            269,
+            132,
+            332,
+            207
+          ]
+        },
+        "points": [
+          4,
+          8,
+          12,
+          16,
+          32
+        ],
+        "steps": [
+          8,
+          4,
+          2
+        ],
+        "pace_hz": [
+          10,
+          20
+        ],
+        "min_interior_px": 6,
+        "max_spread_mm": 15,
+        "max_jump_mm": 30,
+        "jump_window_s": 0.2,
+        "mask_dilation_px": 3,
+        "rigid": {
+          "reference_fraction": 0.9,
+          "inlier_mm": 10,
+          "iterations": 200,
+          "min_cutoff_hz": 4.0,
+          "beta": 2.0,
+          "derivative_cutoff_hz": 1.0
+        }
+      },
+      "dataset_revision": "baf61582e3e475ea614a638cd316eeb4a4433eeb",
+      "run": {
+        "catalogue_revision": "ee45e5de8b065f104b2caf954e0dd6b35f5eccd6",
+        "per_condition": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/1",
+      "condition": "d1",
+      "config_sha256": "f6dfb9efc0c1af60fe74e7e690f1434b8cb38873fbec67a90ccedee35ea54145",
+      "episode": "put_cup_in_bowl/d1/1",
+      "episode_number": 1,
+      "frame_list_sha256": "91b511e8efb74dc2bd9105bcd7bdddf089e9fd2e8e63a46d4144fde5a25a9900",
+      "frames": 222,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "4cb82555e97b7a8343c1f818325eeecf6995c24189fa28cad04e1953473d8ba1",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/1/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/1/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/1/episode1.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/1",
+      "source_hdf5_filename": "episode1.hdf5",
+      "state_csv_sha256": "9027ae0e3a53f825b8c4ec8bff829e204269e8f4ff50ef58d121e6103e235be4",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/2",
+      "condition": "d1",
+      "config_sha256": "56f4beb6008613240352fe482a6f9b11189f6b09f56c333e24a4b408efc30af1",
+      "episode": "put_cup_in_bowl/d1/2",
+      "episode_number": 2,
+      "frame_list_sha256": "10389c6d67040fafe4eb5a1b8dbc2c315d92d77c68856221b4f6d1dd965fa2eb",
+      "frames": 232,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "44c3aa17722d1e2d1035c400c3b70ab1fd9c28083ff16256d5590af8688a8750",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/2/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/2/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/2/episode2.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/2",
+      "source_hdf5_filename": "episode2.hdf5",
+      "state_csv_sha256": "4e2b6c1c8446d3c5f9ceb3dc84be8fea6e99301580be5d874f3bb05bdc87fdc1",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/3",
+      "condition": "d1",
+      "config_sha256": "fd88a5ee1aa1426cc88e9d8aa3603652c771f9dae7562bf2fde6578c3579c29a",
+      "episode": "put_cup_in_bowl/d1/3",
+      "episode_number": 3,
+      "frame_list_sha256": "8c7789cceef4bde84433982c9715272c5183c6298f0aee27e646df1de39b31ac",
+      "frames": 220,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "3d23e88a79444259bec892440b4cfa6257265f3a007a1ab158be04fd72123571",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/3/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/3/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/3/episode3.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/3",
+      "source_hdf5_filename": "episode3.hdf5",
+      "state_csv_sha256": "dea618b35ca3c43a71389094fde35ae7d99f97a13905ca486c20083a6879e9d2",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/4",
+      "condition": "d1",
+      "config_sha256": "a6bb68544c4db512b6cb880238f2ef027d6820a185ef02b024529e6691efe2b3",
+      "episode": "put_cup_in_bowl/d1/4",
+      "episode_number": 4,
+      "frame_list_sha256": "393c068193aca176d791c62e0f633f7cfb7782a00b8ae226336b070aad19f85d",
+      "frames": 217,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "6919d3826e6d0b3e785c1db6921eb013baa4e7d7d97bdee6f9198237bf85b10f",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/4/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/4/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/4/episode4.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/4",
+      "source_hdf5_filename": "episode4.hdf5",
+      "state_csv_sha256": "9f1f4148c20e0acf9625ced199660793259d0db4aac94aecd88dc198ce6bc934",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/5",
+      "condition": "d1",
+      "config_sha256": "c5798ba9606e415f0ef11f2db9b0333caee5c88b5df3b014f67b121e695eed82",
+      "episode": "put_cup_in_bowl/d1/5",
+      "episode_number": 5,
+      "frame_list_sha256": "8e5748b35e5632c2f7006a12ffde86aee71fdef4c2739ebc2eb6fb77c78e23ec",
+      "frames": 191,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "7d5b1f5bb603b60bc94889c230bbdcd49f1bc684cd8178a524946a74637755da",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 3,
+          "name": "red_apple",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/5/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/5/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/5/episode5.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/5",
+      "source_hdf5_filename": "episode5.hdf5",
+      "state_csv_sha256": "7b4e53dc88316b8387a3433c707b7065af5805a3de27bd180dc82966862769fa",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/6",
+      "condition": "d1",
+      "config_sha256": "efc276ad6e5ecb420a625866d4319aa9966b8468d24a9e213127ff6ad9c26b6e",
+      "episode": "put_cup_in_bowl/d1/6",
+      "episode_number": 6,
+      "frame_list_sha256": "542e580c5afd67c3dbf2916ddc59f829f23d81ebc367d7782aecf4d076abbab1",
+      "frames": 228,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "04c39396eb3cc104a118ca27ce06419956721b82ef4bf75c309f78aaa7dc3dcd",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 3,
+          "name": "red_apple",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/6/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/6/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/6/episode6.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/6",
+      "source_hdf5_filename": "episode6.hdf5",
+      "state_csv_sha256": "63240366c86e3b4d02d572e43426a3a01e64cb1421607c3f296093154802b83a",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/7",
+      "condition": "d1",
+      "config_sha256": "de60847cd34c922850e2a1e92227cbb644da8e9c16d5c8cd84c6d8e12f763fc1",
+      "episode": "put_cup_in_bowl/d1/7",
+      "episode_number": 7,
+      "frame_list_sha256": "f1929f836b5b7f02dc87c102d701254d03882963e8184bc13faf03d7a841a449",
+      "frames": 200,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "cc695bdd6f855e49cee8b9a7decbf4f9daa7ceb486f9ffe8551918577a0a99aa",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 3,
+          "name": "red_apple",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/7/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/7/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/7/episode7.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/7",
+      "source_hdf5_filename": "episode7.hdf5",
+      "state_csv_sha256": "ab7be68dc75977a3fb83627eac301f3691da3aad16ab274fb22e56bf1c807ef6",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/8",
+      "condition": "d1",
+      "config_sha256": "ab5b5bcef2afc8f090a61838ce9d972871fc330e6ed2b4a81be9d0e79186e209",
+      "episode": "put_cup_in_bowl/d1/8",
+      "episode_number": 8,
+      "frame_list_sha256": "f9bb5196ca97fd53f45c2cf2c62ecc3e87d39a992122d5c43c2d0b282473e0e8",
+      "frames": 224,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "6a9db0cbc680c7edc35273d08c8ba00bd6ccce426659714ec7fc431c80799cda",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 3,
+          "name": "red_apple",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/8/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/8/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/8/episode8.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/8",
+      "source_hdf5_filename": "episode8.hdf5",
+      "state_csv_sha256": "c3dff2da4dbe9ff441156d933f677ff5624e092dc5f6705f0318a12bafff521a",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/9",
+      "condition": "d1",
+      "config_sha256": "f466dd6fd9dbabd9446258b36319729ef6946f75de1b1b589b16790646172048",
+      "episode": "put_cup_in_bowl/d1/9",
+      "episode_number": 9,
+      "frame_list_sha256": "6ccc8bfb977c16619b4ebb25b58c539c11f49290761b4493a5880b3b0b617a98",
+      "frames": 244,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "4e3cdabc7826c30f0b46b6bb73cf93153781d23962798e324d6a0a515fda74b3",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/9/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/9/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/9/episode9.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/9",
+      "source_hdf5_filename": "episode9.hdf5",
+      "state_csv_sha256": "3045c016bddac2ee174540b25bf2677a6165e86c03fc8ec8ed242ac1a93b927d",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/10",
+      "condition": "d1",
+      "config_sha256": "1324e35e229ad6228d80b65a7d7b2d656efeed6d538ac691b7471cb90624ffba",
+      "episode": "put_cup_in_bowl/d1/10",
+      "episode_number": 10,
+      "frame_list_sha256": "9400a70cd9f1f72b9a00ec954aecd2b53a9fffdfbe454552dce5e07e81f94c8b",
+      "frames": 206,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "6d51c039b4f74bd896a82b90ec503b250c16e0d125f73b418ac966f3dd34a6f8",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/10/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/10/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/10/episode10.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/10",
+      "source_hdf5_filename": "episode10.hdf5",
+      "state_csv_sha256": "f997d7e76e5e595e963c3ef6929ecb2ea44a7ceccc2b8feefde644d558ca0199",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/11",
+      "condition": "d1",
+      "config_sha256": "67dcb1144ae1552017546ad6f0ed8d5e4162084609485bdacebe40faf0480e8b",
+      "episode": "put_cup_in_bowl/d1/11",
+      "episode_number": 11,
+      "frame_list_sha256": "167a266475f94e6ee7a30e1c4aad81f04aa1b27dccbdcc00eb3989cb77bc832b",
+      "frames": 221,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "2b2387944e5fa84957ac3404b92b715732c7d03f459a22d8382316672cf680a1",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/11/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/11/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/11/episode11.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/11",
+      "source_hdf5_filename": "episode11.hdf5",
+      "state_csv_sha256": "8d3007e9493df9e7d1d563eae5fa7a423646a93e2ae7f20fad3ba42f28f23c9b",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/12",
+      "condition": "d1",
+      "config_sha256": "8522a5b60ae7bfbbbad674709ab857c0caa9957bd5c5eabc1ca0a2990e59ddcb",
+      "episode": "put_cup_in_bowl/d1/12",
+      "episode_number": 12,
+      "frame_list_sha256": "0bd1f77f4260a3977f9e3d13a58c9a56f1afb4d86d083b2030546c1758abdf0e",
+      "frames": 202,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "7ae4743c7a00b65a7bcd808753bafa47c95a2369ac3bde6481906b671cfba511",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/12/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/12/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/12/episode12.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/12",
+      "source_hdf5_filename": "episode12.hdf5",
+      "state_csv_sha256": "8e01395bf6372c71adbf6510d2e1f5daf838fc8100ed4ff3474d1477da8103d0",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/13",
+      "condition": "d1",
+      "config_sha256": "25276961254fd4f7c0d34d0c6c25d2186a852cde9c2860f9f711dfe9ee0068c6",
+      "episode": "put_cup_in_bowl/d1/13",
+      "episode_number": 13,
+      "frame_list_sha256": "8884117c03e429faf450d87c9aab14b496cafdb1a6745065a0f3eb57df035dcb",
+      "frames": 253,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "5a466be54a83376c049fd02f46b85067740ca2573394ae6a2af2bd16c287ec1a",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/13/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/13/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/13/episode13.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/13",
+      "source_hdf5_filename": "episode13.hdf5",
+      "state_csv_sha256": "157748f5c40c0990a8927beaafd39c9c7ec0269925254c9728a657c46881d06d",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/14",
+      "condition": "d1",
+      "config_sha256": "7c763d312fd3299d94a463121c08cada1b3bd0dff13881365af5bd0c63c96cd5",
+      "episode": "put_cup_in_bowl/d1/14",
+      "episode_number": 14,
+      "frame_list_sha256": "5259ff43666b41edb257c50ef43d44369c9de9b6571aa3c183ef08ad22fa5167",
+      "frames": 205,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "43f8c1830fbe9c98fd16b770d54ab273d3d97c8e06f4ba7c863a3f7c09a4356e",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/14/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/14/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/14/episode14.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/14",
+      "source_hdf5_filename": "episode14.hdf5",
+      "state_csv_sha256": "dfb19210adc2817559243a5f337b80a82265dca35cf5337c255f3d4c55afca46",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/15",
+      "condition": "d1",
+      "config_sha256": "b8b74d2490603cd422851a4994f38ad6dbacd345196a6e9ff5b8020357ff2d52",
+      "episode": "put_cup_in_bowl/d1/15",
+      "episode_number": 15,
+      "frame_list_sha256": "f4beb82cad554837abba84dbe32c8fe78c80636814d71276325226678a372796",
+      "frames": 231,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "c71049a89fd5c6f90dfb794c4a488f137addec6813dd33c0af0ec5e0b398017e",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/15/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/15/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/15/episode15.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/15",
+      "source_hdf5_filename": "episode15.hdf5",
+      "state_csv_sha256": "0c8d6d98f9564532dc6629b8fd86c70dab072e8f63b334fc3b0d006741bb7c94",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/16",
+      "condition": "d1",
+      "config_sha256": "97b4a6274de2683449fda8597d151be6b593b01d2d06d6106b2285992ec2e2d9",
+      "episode": "put_cup_in_bowl/d1/16",
+      "episode_number": 16,
+      "frame_list_sha256": "6a0ad40ac6d804cc87d71dd745418b91dbab303542526fd0f510cb0e68de2e02",
+      "frames": 213,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "2581e0ede6e16407116d3de9b63fd52feecbfadbf299a43fcfee3d72bdc31570",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/16/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/16/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/16/episode16.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/16",
+      "source_hdf5_filename": "episode16.hdf5",
+      "state_csv_sha256": "30c43b6f8255d03ad465ffdfaaa3d4131096c5605474075a77c0ab1334a748d0",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/17",
+      "condition": "d1",
+      "config_sha256": "3e6f72a5eab463d5a3c6ad6c5b11089cef566938446f4dcb5d726928c13f6f2b",
+      "episode": "put_cup_in_bowl/d1/17",
+      "episode_number": 17,
+      "frame_list_sha256": "a1f9bfdce566f5501ec9bbb56c86cd6f8ea8fc608508eb907077641b71289d66",
+      "frames": 208,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "2ea3a35ce4ec37d8072b21d98c2c334dd5e49f1228ac8cd8d2eee8d34924c503",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/17/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/17/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/17/episode17.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/17",
+      "source_hdf5_filename": "episode17.hdf5",
+      "state_csv_sha256": "3145bccace7bb5b3401ac0489317aae78c1ca4f73183a58f25ea699a59ac93ff",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/18",
+      "condition": "d1",
+      "config_sha256": "2ab0965f6e63c1e9a6f3ddfc74d3416e412b72b33da5f4f35438334fd9af045d",
+      "episode": "put_cup_in_bowl/d1/18",
+      "episode_number": 18,
+      "frame_list_sha256": "4924119cc9d77463a3e8cd5287bf6a90fb6e107d5e6a4fbf33aaf858219bf779",
+      "frames": 220,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "fd392c1616781c37ac7023f4d652eaa05f4d92f8dbe7ec47172266e2d583fddb",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/18/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/18/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/18/episode18.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/18",
+      "source_hdf5_filename": "episode18.hdf5",
+      "state_csv_sha256": "442edc9cca01e9f65e7b36e52cbc7b7f45ff46d9143f94c05ebde8be6fe7dd1c",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/19",
+      "condition": "d1",
+      "config_sha256": "67cc6e95c869cdbd2cb02bbf078fee6089b633e5f8fc072d99030a00d85de6af",
+      "episode": "put_cup_in_bowl/d1/19",
+      "episode_number": 19,
+      "frame_list_sha256": "26be6785b41af95dc40630d9bd94cecd99842549112347e086549c72ba85125c",
+      "frames": 223,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "2e7f9e37cca92a19923622f95ef393226e3291bcfe6661df91cbcd4849ed7cb9",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/19/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/19/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/19/episode19.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/19",
+      "source_hdf5_filename": "episode19.hdf5",
+      "state_csv_sha256": "330c3b293ff919772ae1aa1628f2c0b446e3d5f823a7e44706653149b8ffac3b",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/20",
+      "condition": "d1",
+      "config_sha256": "4a254c4b8e007f674a3b757c5ad66aa424521c080d874a0ab74213bf98ac65f5",
+      "episode": "put_cup_in_bowl/d1/20",
+      "episode_number": 20,
+      "frame_list_sha256": "8244262a09e019ba118af3c5867e36ce4fb92b9930d57120c7cffcee6972856b",
+      "frames": 223,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "a1ed1b2af81188be96953176114e46d737a0922e58a42f087605e55c49e31e5b",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/20/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/20/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/20/episode20.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/20",
+      "source_hdf5_filename": "episode20.hdf5",
+      "state_csv_sha256": "5e56d1167a4fea9f7cff27f7df8306413f37cf4026a0327d9a05a90141f276a6",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/21",
+      "condition": "d1",
+      "config_sha256": "8c0267d6d9fbac74e1e46aaa36bc41a449620cad5f219de9a7f9de9c2c2670e2",
+      "episode": "put_cup_in_bowl/d1/21",
+      "episode_number": 21,
+      "frame_list_sha256": "052650604a5d95a059525e73ddf8fcea37793b2a9e7386948ad6b1eca987b995",
+      "frames": 225,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "d9529b94a4d3f0095752c30cc70daf72f6ad47c59b0e53c7105bbcb2c89d231c",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/21/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/21/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/21/episode21.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/21",
+      "source_hdf5_filename": "episode21.hdf5",
+      "state_csv_sha256": "0bb938fa6fece3076b176a8968ac076ad3d77f69564e68033aac82c06e58f64f",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/22",
+      "condition": "d1",
+      "config_sha256": "6ef221764c2c510df681708a9346ee1d7e6f45711d6aaeeb5fa88ccf3068bc5c",
+      "episode": "put_cup_in_bowl/d1/22",
+      "episode_number": 22,
+      "frame_list_sha256": "8e19cd7954ac1d14d04ec9f29e9f9d44e7592ec340f2c79041b19c9d410fa628",
+      "frames": 207,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "984478a103a5c1a1a55c09d0acab23c113116019289dac8464733e73818a1bd6",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/22/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/22/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/22/episode22.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/22",
+      "source_hdf5_filename": "episode22.hdf5",
+      "state_csv_sha256": "ef8a960e955c34fd7a197f623e41654104ce5e840ed07fca02c84a07456cebdc",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/23",
+      "condition": "d1",
+      "config_sha256": "e5d30b47edbd57284fa0c2e88a31a7501d2301f69af9c5af79a0c2df6bc731f9",
+      "episode": "put_cup_in_bowl/d1/23",
+      "episode_number": 23,
+      "frame_list_sha256": "de60a42b8c1703f00c5047cfb8d59bc516f019e9e241be4b3164a39a9a3ae939",
+      "frames": 233,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "a8fdc0799ab93b1778ff10daeb3631080e3d44ab87db0876c1d7b879cb45067a",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/23/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/23/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/23/episode23.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/23",
+      "source_hdf5_filename": "episode23.hdf5",
+      "state_csv_sha256": "cef7c84a03ed3347be842df47f97cbd92bc898afcb7f1acd3b2f2c8854ab9fb7",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/24",
+      "condition": "d1",
+      "config_sha256": "c9beb1edc85e5bdd7af4586f110fbce83aa59dc46cfb73951b655c97e779e401",
+      "episode": "put_cup_in_bowl/d1/24",
+      "episode_number": 24,
+      "frame_list_sha256": "016a6ce216d42cd34e5615a22efbb46e053eb7c0590833600f732454e582548f",
+      "frames": 188,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "0f457c3f9636a1e3d7952c645f7c22d662b67f6ad1109cb23445f034bc70ae60",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/24/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/24/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/24/episode24.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/24",
+      "source_hdf5_filename": "episode24.hdf5",
+      "state_csv_sha256": "1d982e9e0eadd8eadfe691480d384478d6ac355586c3e2b64f61343c6f757f56",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d1/25",
+      "condition": "d1",
+      "config_sha256": "82d63c73c058bb17bfe8292ea7c1b66b72404a6425f19a5c2db1aba8bedcecab",
+      "episode": "put_cup_in_bowl/d1/25",
+      "episode_number": 25,
+      "frame_list_sha256": "3b3c0fb124cf295ab1228143077e89a5f32f663b738e14930d7136000488cc53",
+      "frames": 223,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "5a0890f54fa17db464dd33ac3d3474bc65a86d72d2ac759a46d81bcc0b53e0e0",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d1/put_cup_in_bowl_amir_d1.tar",
+      "review_2d": "put_cup_in_bowl/d1/25/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d1/25/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d1/25/episode25.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d1/25",
+      "source_hdf5_filename": "episode25.hdf5",
+      "state_csv_sha256": "2138fb6d35509ff7e23911aa0c0b8e5873d1a58d74a068793ac1137893650418",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/1",
+      "condition": "d2",
+      "config_sha256": "4db4981ab2647f65c93998b0c840cd13453c99203954de24cda8770f2cec2008",
+      "episode": "put_cup_in_bowl/d2/1",
+      "episode_number": 1,
+      "frame_list_sha256": "f6ee81262d44695e47a99a750895a7b3b785cd7e03781985495c39bc90ef3621",
+      "frames": 210,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "f1cb26deea7ab100f17fc759cf5f57a39e051f4a12c3c5159480659f915216d1",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/1/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/1/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/1/episode1.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/1",
+      "source_hdf5_filename": "episode1.hdf5",
+      "state_csv_sha256": "b2379cc8a8a95a3e2a70f6afc17adb8e006da726575573c2247b4edcdc46c51e",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/2",
+      "condition": "d2",
+      "config_sha256": "e5c62967841a8ffd6d602b4475d4279d1841e58830e27f66c703aee3091d79bd",
+      "episode": "put_cup_in_bowl/d2/2",
+      "episode_number": 2,
+      "frame_list_sha256": "3f0993f677eb140387d2323a645f0cb76400a96297aa931779f6eb5cf16bdc50",
+      "frames": 235,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "5b4a8a44d2770aa4828ae00cd424a14e87212c00d63e6692a92e7f0e15c73ef6",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/2/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/2/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/2/episode2.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/2",
+      "source_hdf5_filename": "episode2.hdf5",
+      "state_csv_sha256": "b944c4651b304500a407d508a614ddea32085bbac6fda7e1ebdbab5a4e314330",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/3",
+      "condition": "d2",
+      "config_sha256": "08eb7c7ba740f29ec6138464f0468e56bbf24d025decaee8ff97cbe22c5c973c",
+      "episode": "put_cup_in_bowl/d2/3",
+      "episode_number": 3,
+      "frame_list_sha256": "24d82a54f37fbd2b0bbf295c321beab7b0074c6c79eb756917fb9a22de970e93",
+      "frames": 245,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "384248a7f4400a70a1803a422dae7e0e420f3198d2c91b0ad7557887c3fdf431",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/3/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/3/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/3/episode3.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/3",
+      "source_hdf5_filename": "episode3.hdf5",
+      "state_csv_sha256": "80ed26c1044a111c44e5a5608c2c9edb5181e3b85c51dcc864dc8b66ccaa909f",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/4",
+      "condition": "d2",
+      "config_sha256": "091b4241296c090b1e29dddf7051d466fa501616204e041c6476f4cea12c4ab5",
+      "episode": "put_cup_in_bowl/d2/4",
+      "episode_number": 4,
+      "frame_list_sha256": "c8a30c9d6ca29093dc90c950340741dfd427abf136f836bcfe7359f3d440871a",
+      "frames": 213,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "780b1df4b158df2b2362d74f112d0926350cb52516c985ae4cad1067904da848",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/4/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/4/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/4/episode4.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/4",
+      "source_hdf5_filename": "episode4.hdf5",
+      "state_csv_sha256": "227306fce445e2ac2ecc4b1818ca99c68a003b103101cb11212c44ef6d6a5729",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/5",
+      "condition": "d2",
+      "config_sha256": "678a92ba6bd19abc3de01e7a0d30198b52f7f64ae099ec91fba5416ab6a8712b",
+      "episode": "put_cup_in_bowl/d2/5",
+      "episode_number": 5,
+      "frame_list_sha256": "9ff9ded62addfa67e0facfd92963114f515c08d46e9134a9f1387a2a8899c484",
+      "frames": 219,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "7ac4fff2856c7856d79015d38b481867887cc06d5c21368fd7727474dd8337e9",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/5/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/5/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/5/episode5.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/5",
+      "source_hdf5_filename": "episode5.hdf5",
+      "state_csv_sha256": "781d8cf034ce420726e1dffb13147cf114e7bb5e7f78bf464ba33abcd8a61048",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/6",
+      "condition": "d2",
+      "config_sha256": "f110a68599c55c6a84891fca1dc165be23650344a27729a78b6aeb1a50f82042",
+      "episode": "put_cup_in_bowl/d2/6",
+      "episode_number": 6,
+      "frame_list_sha256": "70f6a5841f2b3ad4ccd8a7a7601886f1d862a5b723bb77d66d0418f2e70dafdf",
+      "frames": 206,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "cb7c3a892c24f827d87069efcf1aac72cb83180fdcb438b9c3ad72069887731c",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/6/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/6/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/6/episode6.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/6",
+      "source_hdf5_filename": "episode6.hdf5",
+      "state_csv_sha256": "154756ee335a1f2d05aa12f88a4c9ea1617d4648d09f5ab7cf5d5da9e0e842a5",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/7",
+      "condition": "d2",
+      "config_sha256": "beb309bdd9d4728f084bf5a1e1b06bb120efebfe5d8ed441f45c3d24b4cd2206",
+      "episode": "put_cup_in_bowl/d2/7",
+      "episode_number": 7,
+      "frame_list_sha256": "47c0cdd8bd2f844b4c565c49a0466176d56632a89a9df776829155fa75d03365",
+      "frames": 212,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "1a4b62ff705e9f35031853f8d2989582a74a0b1e3e78fb6748d9b656dfc051df",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/7/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/7/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/7/episode7.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/7",
+      "source_hdf5_filename": "episode7.hdf5",
+      "state_csv_sha256": "00fc13bb6b28923cba336ac56e22ea0dbc3723dd2c0ba40bd90469c237d1cd8a",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/8",
+      "condition": "d2",
+      "config_sha256": "f2f251a0ee0881ba556bc0ae5db01c9f8807ed5b53aeea74af92cf14b8122770",
+      "episode": "put_cup_in_bowl/d2/8",
+      "episode_number": 8,
+      "frame_list_sha256": "67d75853151c9988a03ee789be5a419288922a2e1440340a8de07e717b8c2070",
+      "frames": 210,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "2233a3408b4b839e0fc77ba935cd16afeae545a8c14f0006608eaa9802819c42",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/8/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/8/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/8/episode8.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/8",
+      "source_hdf5_filename": "episode8.hdf5",
+      "state_csv_sha256": "0c71561cf7d7cfff163370fb5b69c4700e18a2118edc511638ade19a66bb37c4",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/9",
+      "condition": "d2",
+      "config_sha256": "b11d99afa89a413b2c67fff3ad39b07380ede003cd4d9e92cbd6f35c2222b669",
+      "episode": "put_cup_in_bowl/d2/9",
+      "episode_number": 9,
+      "frame_list_sha256": "32fd23cd35157d4e77976b5d7f2c5adff8850b56217d7d8d48411c907f388010",
+      "frames": 228,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "a2c6fdb1feb2a8fa0d8b53b50a4fc94fb7d2154c458942730a6efe3ee81022b0",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/9/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/9/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/9/episode9.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/9",
+      "source_hdf5_filename": "episode9.hdf5",
+      "state_csv_sha256": "a36a8312470af1198eb725d5ebcb3feea4d25dd1755c4c8d3c26ed5097f70a9d",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/10",
+      "condition": "d2",
+      "config_sha256": "c99a634047201a9eab8513aa7e0dc357c9a7d788bca5c4ea1d33e9170eaf658c",
+      "episode": "put_cup_in_bowl/d2/10",
+      "episode_number": 10,
+      "frame_list_sha256": "101d8a03577dec749a3a5d72f8717b532bbb02824887a082799f2e336d913a81",
+      "frames": 202,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "477aa9f50d5a03c68309be871b871d5408af3a591fc33349ea2be23745ec515a",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/10/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/10/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/10/episode10.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/10",
+      "source_hdf5_filename": "episode10.hdf5",
+      "state_csv_sha256": "b20c417a2cff142cfaa069203b8468d8c531bedb4a209fa486a03e5c62e3fa31",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/11",
+      "condition": "d2",
+      "config_sha256": "a9dd1a80cc40c3e02547c66ed75b0e56f0b321491e1775e9fa5076ffe406f39e",
+      "episode": "put_cup_in_bowl/d2/11",
+      "episode_number": 11,
+      "frame_list_sha256": "802a5f8a11ce04cd942831812d6246820a4f00d9e36155f9d3d6bb099a657f65",
+      "frames": 244,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "17299ec389c6748a3fca5d80a72cd63735c9a30313168f0e4a9254f1fdbc525a",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/11/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/11/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/11/episode11.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/11",
+      "source_hdf5_filename": "episode11.hdf5",
+      "state_csv_sha256": "1e4d1c52cfd07317811f4645a98a4e4e153e6bce68daaacd32eb78165d954bb8",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/12",
+      "condition": "d2",
+      "config_sha256": "5eea94000b12b83ad89669ec3e512a69c512e35e645c06ccdcdd95c951575fdd",
+      "episode": "put_cup_in_bowl/d2/12",
+      "episode_number": 12,
+      "frame_list_sha256": "b2bd2d220da85588bd797aeddc67d2cd04851c0017d372c225562d629ccb0b7e",
+      "frames": 225,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "6049e9a0b9c3d151ca244ebb4e6da7564e36de6c44dc27513e6cd7eb600e5ade",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/12/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/12/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/12/episode12.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/12",
+      "source_hdf5_filename": "episode12.hdf5",
+      "state_csv_sha256": "04d5c12e3a4f598d70157b98b8e36dfb314cf35bb1713fb64adbdb8c50a82794",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/13",
+      "condition": "d2",
+      "config_sha256": "91457052452b2f6c1b0bd350d404b1bec52f68ed702718cccec87b7ba2622f28",
+      "episode": "put_cup_in_bowl/d2/13",
+      "episode_number": 13,
+      "frame_list_sha256": "45b9e3eab3a70f8573db19c6e0e98726cd68ab46401175f38b6830e16b266fad",
+      "frames": 236,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "d4dfc9c1feeeb2325ec13f626c7db5b7c42ff83d388f1d3900626ed5b9657a50",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/13/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/13/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/13/episode13.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/13",
+      "source_hdf5_filename": "episode13.hdf5",
+      "state_csv_sha256": "a492d8fbc7fad2a34149e97f0fec45a55652150b26fe5c17a12fd36e3bf27f5f",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/14",
+      "condition": "d2",
+      "config_sha256": "39b4d0c22541db98c6f9192f33d3b487de20ca1c43e1c00c49221af8b7645b25",
+      "episode": "put_cup_in_bowl/d2/14",
+      "episode_number": 14,
+      "frame_list_sha256": "3634032747935585d0060d608658e4afb536bda2da36ab253895c44962db6a2d",
+      "frames": 205,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "62a4a6896d9e1c02e5cde3313b118ca2b801e4c9420a5ed2f6d658cb24aa958a",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/14/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/14/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/14/episode14.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/14",
+      "source_hdf5_filename": "episode14.hdf5",
+      "state_csv_sha256": "5f7c43d4dd8c8c1159e8eb63ca24d9253dafa109abe375ef918b291df9f15c5e",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/15",
+      "condition": "d2",
+      "config_sha256": "26a305adb7f0e6e6ad03cf473ed09ee8e23a18a67109668f5edde561d4dd3263",
+      "episode": "put_cup_in_bowl/d2/15",
+      "episode_number": 15,
+      "frame_list_sha256": "41028e5c8e372de4874bbf948a386416f1bcb0d597b8fd867b292c7cda6af962",
+      "frames": 211,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "839e7e9df288ae03f2c083199d346ace9615d62e480f1699ae321ab42d2514b5",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/15/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/15/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/15/episode15.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/15",
+      "source_hdf5_filename": "episode15.hdf5",
+      "state_csv_sha256": "cfdd7ff1ea2df02b346590fbd6417d0e309e5733b33fe511c68f229d0a802d11",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/16",
+      "condition": "d2",
+      "config_sha256": "ec4696de527c6d6ccf10536fe28e0a2992035efebab2311ea917a0e2d287c25d",
+      "episode": "put_cup_in_bowl/d2/16",
+      "episode_number": 16,
+      "frame_list_sha256": "f40a041a230cef0ef60d99d6b897584d9118a4c915db1d6b92bc2f14ba7d735d",
+      "frames": 212,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "41817c892f87320d851d1232d6168051404f8ba5308c47d8256e88be2ea43595",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/16/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/16/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/16/episode16.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/16",
+      "source_hdf5_filename": "episode16.hdf5",
+      "state_csv_sha256": "8b28ad43e702a3883a6f0e0addca52724295d21cd44d0cb6f22bed6d50e2c658",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/17",
+      "condition": "d2",
+      "config_sha256": "1df824cace94a9cd8cb07cd14d706e2e573627757b2c38bf1bff5e564d5676a2",
+      "episode": "put_cup_in_bowl/d2/17",
+      "episode_number": 17,
+      "frame_list_sha256": "5964c175e48aca3c297f239058ebaa4fb1992403a8161ee7e14330c2a78bfdb9",
+      "frames": 225,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "979378234746ee0ed9d61433456ffe5df5872f7c316a93399e97e22701ecb515",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/17/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/17/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/17/episode17.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/17",
+      "source_hdf5_filename": "episode17.hdf5",
+      "state_csv_sha256": "623de182c951a8291fab2dc72f7a341b451ba59c5b4cb66444f6851fb8b0b9ae",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/18",
+      "condition": "d2",
+      "config_sha256": "03be60102733b02d01c875fde4a2a31e25b7d2a45f21d8bde45dfb3d7cca37bf",
+      "episode": "put_cup_in_bowl/d2/18",
+      "episode_number": 18,
+      "frame_list_sha256": "b48e326192114aa823d40e273fe8803a299ed68b41a2d116770fa6788aa94905",
+      "frames": 232,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "d181bead434a2feb36697a59ddbc1735902c6c7c3184272edd3f5d10e8edd686",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/18/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/18/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/18/episode18.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/18",
+      "source_hdf5_filename": "episode18.hdf5",
+      "state_csv_sha256": "09d299eb94952161bbab265dfb5c5ac6ff564c02563e7da8e5e3cf6db2f212e4",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/19",
+      "condition": "d2",
+      "config_sha256": "d18e2671ef071ea065de3c163677d4cab35496653b954d02f57f11e59619b300",
+      "episode": "put_cup_in_bowl/d2/19",
+      "episode_number": 19,
+      "frame_list_sha256": "8faa01bcbda1604182e3cb1af1fe8b9bce748fcc866ac37fb4a2d8f9382e23cc",
+      "frames": 220,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "af64be00a76d3acefb271bc273bac77fff7f44f1359428ec6916dc2d3fd59ea6",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/19/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/19/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/19/episode19.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/19",
+      "source_hdf5_filename": "episode19.hdf5",
+      "state_csv_sha256": "5ab2eaa165951b4f786ff0bbcecbd61447b946a0905d12024a2d5c7794700e7f",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/20",
+      "condition": "d2",
+      "config_sha256": "b494c72aedd281040009c88294f048abd3af0debeeb2d99da86bd4a5193e8895",
+      "episode": "put_cup_in_bowl/d2/20",
+      "episode_number": 20,
+      "frame_list_sha256": "0856c2108783923c4f1bfd2b7199594625ac21f3efaa02e9b059e0e5bcbe78b5",
+      "frames": 223,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "7608e34860507591f8ceb34eb4e29e69e39122d10ec69914c201b08136aa427e",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/20/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/20/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/20/episode20.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/20",
+      "source_hdf5_filename": "episode20.hdf5",
+      "state_csv_sha256": "7368ddce623c696cdc370df31f3477204127848bb30f4448518f8a1880d51faa",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/21",
+      "condition": "d2",
+      "config_sha256": "638a33b3057f680eda9aa5a07cacf044d6b4c4e5ed644c17a48d43f64d2902be",
+      "episode": "put_cup_in_bowl/d2/21",
+      "episode_number": 21,
+      "frame_list_sha256": "e22a833b74f015eda200d9e4c86588cf97fd924b1b4dcaa3c65c648de57bf4b3",
+      "frames": 216,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "879d0b049584a0ff2e503256f6c61157b5e2e2c1a7cced66b01644620874717c",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/21/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/21/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/21/episode21.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/21",
+      "source_hdf5_filename": "episode21.hdf5",
+      "state_csv_sha256": "6f2a60b8d1a0e3c2b4354e68ea9998288bc5c2f985d55b965edd0a1954d19639",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/22",
+      "condition": "d2",
+      "config_sha256": "d7c12664015ddd93fdbb5f7eec091144c63383475b3b95a69424a2c7241e9308",
+      "episode": "put_cup_in_bowl/d2/22",
+      "episode_number": 22,
+      "frame_list_sha256": "d7c229519e0b4555071d1e1239b33576797a07ea68a946ecc5b5a2c68d1cd742",
+      "frames": 218,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "a6365d4fc725ac42bf4a2296e8df18aec98db04b5cc94a140957cb2d1543952c",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/22/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/22/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/22/episode22.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/22",
+      "source_hdf5_filename": "episode22.hdf5",
+      "state_csv_sha256": "95187869c71142c8d81920caa96e70b1877b06a2453994e87a5c23790b70e003",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/23",
+      "condition": "d2",
+      "config_sha256": "f422a1d272ad238bf947d9b1739da30fdee1baa339a6169e6b979c1e8b660bc9",
+      "episode": "put_cup_in_bowl/d2/23",
+      "episode_number": 23,
+      "frame_list_sha256": "bf05cd319df0b9a0a7e7c4fea5f9fde8d650e069878ad1f9b2662643260571b7",
+      "frames": 214,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "f30031e446819bdb120715160857b5256cbb4a497dd5612a4fe5cfdb4a20b456",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/23/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/23/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/23/episode23.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/23",
+      "source_hdf5_filename": "episode23.hdf5",
+      "state_csv_sha256": "43dbb8dae361f0879f5dc7af3642b0cf09913d2eeb6123290d77589267a4cac9",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/24",
+      "condition": "d2",
+      "config_sha256": "0cc66b979bda0645d27e03f0679e551e56787161bb1c8b2b7a7b92543a21f493",
+      "episode": "put_cup_in_bowl/d2/24",
+      "episode_number": 24,
+      "frame_list_sha256": "806bbf8a3bd4638f991cae7b123974f610ed8b08c3e659d15f0401df1ea6b7a1",
+      "frames": 225,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "91da48781c9067a6a1ac72a5ea6ed4e49298a9e240ffea34b0b67da77ea54cdf",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/24/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/24/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/24/episode24.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/24",
+      "source_hdf5_filename": "episode24.hdf5",
+      "state_csv_sha256": "ad0b081bf8534b907ce001132ff2b8d0e9381371484963bfa599ddd44d3bcf75",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d2/25",
+      "condition": "d2",
+      "config_sha256": "e888dbfae3e1f724b9b97eaece07f4137f842089cd0a7dd3d64340dc7bda9638",
+      "episode": "put_cup_in_bowl/d2/25",
+      "episode_number": 25,
+      "frame_list_sha256": "c8a4d444df1475c1d41ca0c04723757357da5b084a911bf7c28a106dac684f4f",
+      "frames": 236,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "c7a4c00e27e7b7121251dde1c131194249e5611a4b62d064b5ed08f63ef5122a",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d2/put_cup_in_bowl_amir_d2.tar",
+      "review_2d": "put_cup_in_bowl/d2/25/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d2/25/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d2/25/episode25.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d2/25",
+      "source_hdf5_filename": "episode25.hdf5",
+      "state_csv_sha256": "6ef8f817270043e3cf98b975e1458138e4e0758cdac90206f71c92148c295a0f",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/1",
+      "condition": "d3",
+      "config_sha256": "712a94b6832ec9cca31f1984ce7baa64f30305c2ba1f762acf2890aefd3d2b65",
+      "episode": "put_cup_in_bowl/d3/1",
+      "episode_number": 1,
+      "frame_list_sha256": "c9dae79a1840700f84ab8ea78f561b0b8a9cc5e9f77fce4c6dbf2bed59ed91f6",
+      "frames": 206,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "ca644db6db929d88b11e220810512f87f3090080729e7fc4a7ab77a54f119f99",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/1/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/1/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/1/episode1.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/1",
+      "source_hdf5_filename": "episode1.hdf5",
+      "state_csv_sha256": "addbf1c84c6e433c494ef83946207619011dd17d834f21a1ee7cef81449b2d31",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/2",
+      "condition": "d3",
+      "config_sha256": "ad2eeb5464f7fe8429b4950d83ef30cdb81a100daa40f90ea472cf23d87115d1",
+      "episode": "put_cup_in_bowl/d3/2",
+      "episode_number": 2,
+      "frame_list_sha256": "aff6776a30fda49400702c965abd6adecff5f8007294ea43fb532b470873be57",
+      "frames": 241,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "f9bce1da62190fe2d15e64497a2341593eb61dbd0912e3a12d6e8a9c7e4f3955",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/2/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/2/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/2/episode2.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/2",
+      "source_hdf5_filename": "episode2.hdf5",
+      "state_csv_sha256": "9867b75ef2fa60a49cff7e2bfa1cea70524946ed371befdf3a30f1ec60adfbb4",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/3",
+      "condition": "d3",
+      "config_sha256": "006e7504029a07e9a03825f53a3e7ce36e6ea3f556edf2b94da7d5c29c95a62d",
+      "episode": "put_cup_in_bowl/d3/3",
+      "episode_number": 3,
+      "frame_list_sha256": "70ccfc4890cce121e663c15943bc3161c357a9c6702ed2adacb67ea4b2743f2e",
+      "frames": 220,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "8889615ff59fb83395e58fc734a2cf9e1969c209d2938e6bf4f4acaeccbbea4e",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/3/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/3/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/3/episode3.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/3",
+      "source_hdf5_filename": "episode3.hdf5",
+      "state_csv_sha256": "ecb2cd82426d7af635ccbf7d3d1c4399b00db49e60982fc198913e2d34baaa6c",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/4",
+      "condition": "d3",
+      "config_sha256": "5d89e4bddc435fdd271aec37618b6ca77bd76570a11d0d084db7ec4ee1a86f02",
+      "episode": "put_cup_in_bowl/d3/4",
+      "episode_number": 4,
+      "frame_list_sha256": "abd564cea432274c096fc5b2950442323fba689baa4a928d472dbcb106eaf4e3",
+      "frames": 221,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "285d461379108854506ddace742d8d0b0065a4e88827df3334a28c3adb19a394",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/4/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/4/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/4/episode4.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/4",
+      "source_hdf5_filename": "episode4.hdf5",
+      "state_csv_sha256": "7ff5cd3b053d0838d04041c497ef39ff31c3f481582cf4a7c5f0a078830adb20",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/5",
+      "condition": "d3",
+      "config_sha256": "c9beb804d61a52ecccb3532a7625e7a7e5e4f8b3655cce9555d9f4d3d53da2f2",
+      "episode": "put_cup_in_bowl/d3/5",
+      "episode_number": 5,
+      "frame_list_sha256": "fb53b6d245d44ed8a335e7dac1fafbf079502ad401f8756330398bf6b899d12a",
+      "frames": 212,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "0f2376e9aab901adcb07b58e394612eb69923079e27c372503de96b229a4911e",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/5/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/5/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/5/episode5.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/5",
+      "source_hdf5_filename": "episode5.hdf5",
+      "state_csv_sha256": "48f44a77bca3e47b681619082070285694b8573d171e99587c305b2f747a6c9e",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/6",
+      "condition": "d3",
+      "config_sha256": "01b01553158bebfd435892cb08a212e00a1e911fbf4df50803d3e4f14a3566b5",
+      "episode": "put_cup_in_bowl/d3/6",
+      "episode_number": 6,
+      "frame_list_sha256": "73d7bd79f6729caf7067c7410d41149cc966b786f32e8dfb0c4c8ccf95945dfd",
+      "frames": 242,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "3cfe7568f69808a74800a6db183168c150af4137b2e89a092ea3693d6a8dd931",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/6/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/6/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/6/episode6.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/6",
+      "source_hdf5_filename": "episode6.hdf5",
+      "state_csv_sha256": "4796cadffc56366690c8d30f24c3abce45afcb11aa8a5dbb09566028fa48ba7b",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/7",
+      "condition": "d3",
+      "config_sha256": "4a31aa35e948a0b1629681b73b9d7fe25d9004a8ac1d3e4d162bbfc1ab3ffc15",
+      "episode": "put_cup_in_bowl/d3/7",
+      "episode_number": 7,
+      "frame_list_sha256": "4b42a6e59e9c46b5731703407bbf9c668e2ce67e3f01221d5a79638495180cf1",
+      "frames": 241,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "4121c9c33f0c6995b4336cca3e7cb88a9054f56df03111e0a73676b6e5a6406d",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/7/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/7/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/7/episode7.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/7",
+      "source_hdf5_filename": "episode7.hdf5",
+      "state_csv_sha256": "8af4abd3c136997526e2dd9c42444f185d04d238234707ca9aee85f816785d82",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/8",
+      "condition": "d3",
+      "config_sha256": "2cb7b16b81435b7330b78dda993975da975b82227683b52e09614db293fe34be",
+      "episode": "put_cup_in_bowl/d3/8",
+      "episode_number": 8,
+      "frame_list_sha256": "54ed399ea7946ca552af1dd378fd3f906ff1a661a34fa089364e3cea0a4d6e53",
+      "frames": 237,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "e13da1bda15e8f5764e0be7de55686f3e570910a4fcdd0e9425aeaca19b64724",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/8/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/8/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/8/episode8.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/8",
+      "source_hdf5_filename": "episode8.hdf5",
+      "state_csv_sha256": "235553eaa5e468a84072db033b7c772a496b39c929f2df9e20ae3c67898d4f95",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/9",
+      "condition": "d3",
+      "config_sha256": "8b4095e27f883e7f37eac9d9975b5f589f8513706832e985d1564d5cfbb378b8",
+      "episode": "put_cup_in_bowl/d3/9",
+      "episode_number": 9,
+      "frame_list_sha256": "a359984403cdfcc69cb44e97f38416c9b32cfd47bcac23c530212e856eea2f18",
+      "frames": 212,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "a6eb6e4168912c7cffa67746e8aefd6f0a3ed64a1f6e27c76855e9638a462ef3",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/9/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/9/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/9/episode9.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/9",
+      "source_hdf5_filename": "episode9.hdf5",
+      "state_csv_sha256": "457a88629f51546f46791c3ec791b4a2d47883cbc99d876b2885fa9338257e78",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/10",
+      "condition": "d3",
+      "config_sha256": "692706bd3ed29338e53f11c627f2ebde3fc82cd3b8c004fe9b53d82c070d1ac6",
+      "episode": "put_cup_in_bowl/d3/10",
+      "episode_number": 10,
+      "frame_list_sha256": "876422e799bf6ad4b773e41870a7bbd870b58157308b906a25b3a45ccc5728be",
+      "frames": 237,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "c470f58f20e79db65139f1985e13d4e9573746ede256d39f40c64b4ddd2db791",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/10/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/10/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/10/episode10.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/10",
+      "source_hdf5_filename": "episode10.hdf5",
+      "state_csv_sha256": "b0276d098b8aa2e4784210b77123d04c7c0ad90c51dd00729e6d0cd0c015978a",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/11",
+      "condition": "d3",
+      "config_sha256": "ee4e24ab1fd93807c28a4e34f7494de6db232b39c5fbb19f40aab91b9c7a9f8d",
+      "episode": "put_cup_in_bowl/d3/11",
+      "episode_number": 11,
+      "frame_list_sha256": "4e95dd121243f9811047e15db8277377e18fb05369a8e0cfa3c795f1f3d43ef1",
+      "frames": 203,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "13b813c078af3078c6be20577461f639c6dd0fc15179393e37a37c823f1a24d2",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/11/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/11/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/11/episode11.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/11",
+      "source_hdf5_filename": "episode11.hdf5",
+      "state_csv_sha256": "d9adea7871344b0d88d72fe9f43555d6d7e9657d385ff2005de6496a027cf88f",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/12",
+      "condition": "d3",
+      "config_sha256": "3bd4915fff307e54b8e5f1263dc1b20012cad79f1d73563d9c9cd01677b438b6",
+      "episode": "put_cup_in_bowl/d3/12",
+      "episode_number": 12,
+      "frame_list_sha256": "7c5922107fafdefc5e5f5a2430e0461e749fad212b5b7f4b26a6571e562f32d3",
+      "frames": 225,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "87776eadbc1a8b8b596724412358374bff97d6ad86b68d4617410abec2b831ee",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/12/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/12/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/12/episode12.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/12",
+      "source_hdf5_filename": "episode12.hdf5",
+      "state_csv_sha256": "512a4eb9a5f9612bc46d823f4c05334ca599ccb0e362d0f6787cee1d58f701d7",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/13",
+      "condition": "d3",
+      "config_sha256": "d9abbd56549336b9910281015e0d5e1dd08a487447ae880f15b80f06fceb5ef9",
+      "episode": "put_cup_in_bowl/d3/13",
+      "episode_number": 13,
+      "frame_list_sha256": "0542cf1cdaccb8ccdb9d7fff267098c83b0c74cdc679ed96d07d3d74b5fb9d1d",
+      "frames": 250,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "918fac34543ca6c0b44f18e74747e5304951eb63b70af9abb288c2d2efe6e146",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/13/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/13/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/13/episode13.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/13",
+      "source_hdf5_filename": "episode13.hdf5",
+      "state_csv_sha256": "6f14abb079cddc95185dc21c92d176bc2d7eb3fb948515c241307fbf147b25b1",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/14",
+      "condition": "d3",
+      "config_sha256": "13251cfb5a6517568736600bfab7bdcc509e45a5f44027c0805a2a74948dbf21",
+      "episode": "put_cup_in_bowl/d3/14",
+      "episode_number": 14,
+      "frame_list_sha256": "f1f9c8f6bac73f0e52115936dedff5ef57617517d28aefb19fb43bb2fe4f2dc6",
+      "frames": 245,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "3d3872999198af9e22b390abb5a46901a1d5c943510d44c869c61bdda1c8042e",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/14/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/14/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/14/episode14.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/14",
+      "source_hdf5_filename": "episode14.hdf5",
+      "state_csv_sha256": "b3c6eb0e6def6f07ad437de6b783e36b9831a677c1f6d1980084d5e935fbeb11",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/15",
+      "condition": "d3",
+      "config_sha256": "c9ecfbbe6bff1302752e5ee1ad7e1e874824ab722860e4cccba012be973c7ef5",
+      "episode": "put_cup_in_bowl/d3/15",
+      "episode_number": 15,
+      "frame_list_sha256": "2e10fd873184dc4aaeaa7b900dc642238c514217f3fbdca5650b4038c0c4f787",
+      "frames": 204,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "459c4dbecfcb9207f7d0b811481d1b0a7bf5a319a08f362bc77b311956dff3d2",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/15/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/15/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/15/episode15.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/15",
+      "source_hdf5_filename": "episode15.hdf5",
+      "state_csv_sha256": "721292527ea084fe6f15d4b4a7007651d94d03c9da97c7e37bccd2801a436721",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/16",
+      "condition": "d3",
+      "config_sha256": "72567c0d33c2f850bc08ebc162d734871232a6f29e4d78b2e3a3894c434563df",
+      "episode": "put_cup_in_bowl/d3/16",
+      "episode_number": 16,
+      "frame_list_sha256": "805f28897c35cd555d1b27d1d6c93047321aec57ce47a08a13b646ff6c137ae1",
+      "frames": 212,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "f1328967c0fd5c98c42d60e812fed5a8c025aaad5d2c8af53edad190b4a6a347",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/16/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/16/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/16/episode16.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/16",
+      "source_hdf5_filename": "episode16.hdf5",
+      "state_csv_sha256": "b55273ee9875c2d4a90c1e2f8125a178fec3b9878f93d00427251629e103019e",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/17",
+      "condition": "d3",
+      "config_sha256": "638e6be6b02cad6d07e2e66ca19fdb0504ebb527bcf782e66c4c238f842418fb",
+      "episode": "put_cup_in_bowl/d3/17",
+      "episode_number": 17,
+      "frame_list_sha256": "b49b2c45b6ee20c4d014a062962a455c9523875e0ae9a08f694456d84b6f9033",
+      "frames": 232,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "b926669b92f7d1119a9bd396b41a88ce10a1ac02e4033900906cbb230026d7a5",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/17/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/17/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/17/episode17.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/17",
+      "source_hdf5_filename": "episode17.hdf5",
+      "state_csv_sha256": "f0093d8082f27b71c9fe22dbe71add8a79a9e37a977bce1e0919bf8689304624",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/18",
+      "condition": "d3",
+      "config_sha256": "244888f8a7863f9a9d301d2900e00a7f7dbebeaaba4c6e5b90f66b1a164c42a5",
+      "episode": "put_cup_in_bowl/d3/18",
+      "episode_number": 18,
+      "frame_list_sha256": "70d880c582141cb7f4705efcb8b11d83b563c104b6646e4cc490f4dec6485a45",
+      "frames": 235,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "7d26399a8cb633f4487bc9e3a110eb658816747809f15daeb820b2aea577032f",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/18/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/18/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/18/episode18.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/18",
+      "source_hdf5_filename": "episode18.hdf5",
+      "state_csv_sha256": "59190d5fbdf713ed651fca4622fa35e276e0c9ad259392464cd508b213f1f103",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/19",
+      "condition": "d3",
+      "config_sha256": "f32c3a36aaff5c11186a03550d2235f3350a45610e3e5786dce4cffe99381cb6",
+      "episode": "put_cup_in_bowl/d3/19",
+      "episode_number": 19,
+      "frame_list_sha256": "a54228d6840b3e76263fb01bea548194b946df23d6d633d913efe3341e32e7ca",
+      "frames": 237,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "ad837376d5fe30f7116dd2a043d920632e894019a9ed93e35c2f89a71ba6a7e7",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/19/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/19/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/19/episode19.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/19",
+      "source_hdf5_filename": "episode19.hdf5",
+      "state_csv_sha256": "263e4774ffa0be67502c0b293ebc73ee1201f6af7b66b73b29304be50277cfd3",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/20",
+      "condition": "d3",
+      "config_sha256": "ba0fbecce764cd06fcb39127082290c98c1b6da80c9a9c4a9f3ccccade2e5018",
+      "episode": "put_cup_in_bowl/d3/20",
+      "episode_number": 20,
+      "frame_list_sha256": "a1ce5c5e0c2c6408f08f6749f23e8ab2cedf5fcbdf6a9be1c75a7efb54c84d96",
+      "frames": 225,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "1828fb6dfacabd909c2591a172bfdd2d5b3563f5b04dbd97032d5c8b117c78ea",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/20/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/20/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/20/episode20.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/20",
+      "source_hdf5_filename": "episode20.hdf5",
+      "state_csv_sha256": "9c22ab8ca60ee5339256d4f5746c4f89ceb99a22c06f16c72623dd302af402ba",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/21",
+      "condition": "d3",
+      "config_sha256": "0983fa7c8a8b3d77de38027727b902ee2172750a0fa55116f8da639bad83d5db",
+      "episode": "put_cup_in_bowl/d3/21",
+      "episode_number": 21,
+      "frame_list_sha256": "4ddabb605d7e0a4e87f66af28b8c78192a32e5cbc491688676b0076214af8748",
+      "frames": 214,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "81605d8cd3b8468893e45adc16c950db1fc7cf8d3928229554cfd6849b74f307",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/21/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/21/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/21/episode21.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/21",
+      "source_hdf5_filename": "episode21.hdf5",
+      "state_csv_sha256": "14ba3ca4eccc200eaf45572f0a7ba274a175b61719f2344b359d3bacfe67f01a",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/22",
+      "condition": "d3",
+      "config_sha256": "ab9711126e4a482ecc94cd5b4794e1958b0c6944caff8f389fcbfe4fb9f0f2b0",
+      "episode": "put_cup_in_bowl/d3/22",
+      "episode_number": 22,
+      "frame_list_sha256": "fa82361cb290ff806c9b65557ba54ac394ada372975733349aa3df272af1f780",
+      "frames": 238,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "e27c2cddf4be1ecefbb1bc84820c0fac9cb06cc223d5a06963df02efa57e01f6",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/22/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/22/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/22/episode22.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/22",
+      "source_hdf5_filename": "episode22.hdf5",
+      "state_csv_sha256": "ce97062dffe244bcb86ef23ea7841a41028ef5278549df8e780c05ab249e50f2",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/23",
+      "condition": "d3",
+      "config_sha256": "faa7b6d9751a3ce7c2d091cf83f1ca7e8e749099a48cfa646884d45584f7de77",
+      "episode": "put_cup_in_bowl/d3/23",
+      "episode_number": 23,
+      "frame_list_sha256": "c00abc25960c6f6f9cb334c5b925a4d8649e927f39354d6ee44bb56f17f9c867",
+      "frames": 223,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "ceffd3d0b68240e135a75d341731ed238c42958c8901ff27f2f5f4ffe8ca81ab",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 8,
+          "name": "teal_water_bottle",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/23/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/23/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/23/episode23.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/23",
+      "source_hdf5_filename": "episode23.hdf5",
+      "state_csv_sha256": "d15536901745926797ecb5a098dac7d89373e85dfcd56ed48ad97762f7249ba3",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/24",
+      "condition": "d3",
+      "config_sha256": "b8340968b0ff81b0dac692cc49e659062b34e4da78632da50e94021de6d8a460",
+      "episode": "put_cup_in_bowl/d3/24",
+      "episode_number": 24,
+      "frame_list_sha256": "99c6dcc7a533f16e91e8cab4f01384f422687d556d138db7e3b57132c018c45d",
+      "frames": 245,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "0ea7feaa2b54576c660642403c0d27d1083e3b6352916debcb44caf330dcdd56",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/24/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/24/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/24/episode24.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/24",
+      "source_hdf5_filename": "episode24.hdf5",
+      "state_csv_sha256": "95187e99a0d16b3ff6943519ada6c16ffb3a23182d18593127c0d8d21a4fefe3",
+      "task": "put_cup_in_bowl"
+    },
+    {
+      "annotation_archive": "put_cup_in_bowl/put_cup_in_bowl.tar",
+      "annotation_path": "put_cup_in_bowl/d3/25",
+      "condition": "d3",
+      "config_sha256": "f7bd6c491e98166bc4d8650d38d7cc53ee2f5163371769e2840fc66a78f2a62b",
+      "episode": "put_cup_in_bowl/d3/25",
+      "episode_number": 25,
+      "frame_list_sha256": "b04b0dfcf84a72550923b65db2738b27d2ecfcd76bb0844d4c76dc4512b593a0",
+      "frames": 195,
+      "intrinsics_json_sha256": "f06d76974ac9d69424163da8514206592c3a0fbe65f2598ef7370c32e94779fd",
+      "meta_json_sha256": "4768bb7553d4aebd872abcbf7b30d9005632f32c5b91a24ccce0919aa5b2b537",
+      "objects": [
+        {
+          "id": 1,
+          "name": "blue_cup",
+          "role": "target"
+        },
+        {
+          "id": 2,
+          "name": "white_bowl",
+          "role": "destination"
+        },
+        {
+          "id": 6,
+          "name": "paper_towel_roll",
+          "role": "obstacle"
+        },
+        {
+          "id": 7,
+          "name": "tea_box",
+          "role": "obstacle"
+        },
+        {
+          "id": 10,
+          "name": "black_coffee_cup",
+          "role": "obstacle"
+        }
+      ],
+      "raw_archive": "put_cup_in_bowl_amir/d3/put_cup_in_bowl_amir_d3.tar",
+      "review_2d": "put_cup_in_bowl/d3/25/camera3/contact_sheet.jpg",
+      "review_3d": "put_cup_in_bowl/d3/25/camera3/contact_sheet3d.jpg",
+      "sidecar_path": "put_cup_in_bowl/d3/25/episode25.annotations.hdf5",
+      "sidecar_roundtrip": "pass",
+      "source_episode": "put_cup_in_bowl_amir/d3/25",
+      "source_hdf5_filename": "episode25.hdf5",
+      "state_csv_sha256": "49d27ad1671c9db0698e1ddb4327fd3fecade7290c9180df9f667bd270e6023f",
+      "task": "put_cup_in_bowl"
+    }
+  ]
+}

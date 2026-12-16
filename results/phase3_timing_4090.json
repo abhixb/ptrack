@@ -1,0 +1,124 @@
+{
+  "provenance": {
+    "git": "3b8d9801b466c026ad1057f43e5d508c75c8567e",
+    "gpu": "NVIDIA GeForce RTX 4070",
+    "episodes": {
+      "d1": "data/cup_bench/d1.hdf5",
+      "d2": "data/cup_bench/d2.hdf5",
+      "d3": "data/cup_bench/d3.hdf5"
+    },
+    "seed": 0,
+    "source_hashes": {
+      "bench_round3.py": "58eab97f5d205933affb99c486d858bbb5653a0525ae78a3c4207f632581c311",
+      "round3_measurement.py": "9a05e721c15c61d3811bbc6f3427c516f0482375e1285f340811945c2b9e408a",
+      "cup_metrics.py": "38f1c0b76a8b661f812270363589d608493112b33537d3a18e59486e818de4b8",
+      "cup_replay.py": "c3a30792f4bfd7a11b8d1fe8b819083e1e8036707960193bb8f3fe0f992e94fd",
+      "cup_tracking.py": "55fba1ddfeb6f5997adb8a98d4ba2c008d14ed56079c25aaec62fab76785ea2b"
+    },
+    "config": {
+      "baseline": {
+        "name": "baseline_r2",
+        "source_config": "configs/realtime_cotracker.yaml",
+        "tracker": "cotracker3",
+        "queries": 32,
+        "sampling": "spread",
+        "step": 2,
+        "window": 4,
+        "trained_window": 16,
+        "rates_hz": [
+          10,
+          20
+        ],
+        "seed": 0,
+        "lifting": {
+          "visibility": true,
+          "spread_mm": 22.5,
+          "jump_mm": 30.0,
+          "jump_window_s": 0.2,
+          "mask_px": 3.0,
+          "undistort": false
+        },
+        "rigid": {
+          "reference_fraction": 0.9,
+          "iterations": 200,
+          "inlier_mm": 10.0,
+          "min_cutoff_hz": 4.0,
+          "beta": 2.0,
+          "derivative_cutoff_hz": 1.0
+        }
+      },
+      "inputs": {
+        "episodes": {
+          "d1": "data/cup_bench/d1.hdf5",
+          "d2": "data/cup_bench/d2.hdf5",
+          "d3": "data/cup_bench/d3.hdf5"
+        },
+        "cache": "cache/cotracker",
+        "checkpoint": "weights/cotracker3_online.pth",
+        "fallback_checkpoint": "weights/bootstapnext.pth",
+        "gold_checkpoint": "katefgroup/TrackEverything",
+        "gold_revision": "bc7fdfa1032453aeb5e5fde12cbd257c9e5fc56a",
+        "seed": 0,
+        "sam2_model": "facebook/sam2.1-hiera-large",
+        "sam2_revision": "665f8e2ad61cf5f53d65644ff27c8ee525124610",
+        "cup_boxes": {
+          "d1": [
+            268,
+            138,
+            329,
+            216
+          ],
+          "d2": [
+            383,
+            304,
+            459,
+            393
+          ],
+          "d3": [
+            269,
+            132,
+            332,
+            207
+          ]
+        },
+        "points": [
+          4,
+          8,
+          12,
+          16,
+          32
+        ],
+        "steps": [
+          8,
+          4,
+          2
+        ],
+        "pace_hz": [
+          10,
+          20
+        ],
+        "min_interior_px": 6,
+        "max_spread_mm": 15,
+        "max_jump_mm": 30,
+        "jump_window_s": 0.2,
+        "mask_dilation_px": 3,
+        "rigid": {
+          "reference_fraction": 0.9,
+          "inlier_mm": 10,
+          "iterations": 200,
+          "min_cutoff_hz": 4.0,
+          "beta": 2.0,
+          "derivative_cutoff_hz": 1.0
+        }
+      },
+      "run": {
+        "rates_hz": [
+          10,
+          20
+        ],
+        "status": "blocked"
+      }
+    }
+  },
+  "rows": []
+}
